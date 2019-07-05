@@ -1,4 +1,4 @@
-  link:https://github.com/marufatasnime/Online-Hospital/commit/b49682d076a2f995845ceaa116c1a9b7ad79defb#diff-c84312da4d4adc0035ce315c8acd1bfe
+[SRS](https://github.com/marufatasnime/Online-Hospital/blob/Marufa/SRS.pdf)
 
                               Software Requirements Specification
                                                for
