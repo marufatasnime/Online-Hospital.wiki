@@ -1,6 +1,9 @@
 Date: 1.07.19 
+
 Location: Slack 
-Attendees: Marufa, Sujon, Aishwaria 
+
+Attendees: Marufa, Haidar, Aishwaria 
+
 Start time: 9:30pm 
 End time: 10:20pm
 
@@ -9,6 +12,6 @@ Within this week we need to complete SRS for our project. So we need to divide t
 
 Actions: 
 Action	         Allocated team members 	Deadline 
-SRS	        Marufa, Sujon, Aishwaria        3.07.19 
-User Stories	Marufa, Sujon, Aishwaria        5.07.19
+SRS	        Marufa, Haidar, Aishwaria        3.07.19 
+User Stories	Marufa, Haidar, Aishwaria        5.07.19
 
