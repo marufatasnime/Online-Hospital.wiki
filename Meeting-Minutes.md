@@ -1,4 +1,4 @@
-Date: 1.07.19 
+Date: 11.07.19 
 
 Location: Slack 
 
