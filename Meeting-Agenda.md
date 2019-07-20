@@ -1,5 +1,5 @@
 Date: 28.06.19 from 11:40AM to 1PM 
-Location: North South University
+Location: Slack
 
 Information Updates: 
 •The next 7-8 weeks, we are going to do our project named Online Hospital. 
