@@ -19,4 +19,4 @@ General Items
 
 * Need github wiki pages to document project details.
 
-* Haidar will do the E-R diagram, Marufa will do UML diagram, and Aishwaria DS.
+* Haidar will do the E-R diagram, Marufa will do UML diagram and DS.
